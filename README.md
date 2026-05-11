@@ -144,8 +144,5 @@ These help assess how closely predictions match actual stock values.
 
 ---
 
-## 📬 Contact
-
-Made with ❤️ by **Tanishka Nagawade**  
 Feel free to connect or contribute!
 
